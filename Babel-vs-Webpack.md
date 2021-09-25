@@ -1,3 +1,4 @@
+## Babel vs Webpack
 ### Babel
 ES6+의 최신 문법들을 지원하지 않는 브라우저에서도 동작할 수 있게 해주는 Transpiler
 
