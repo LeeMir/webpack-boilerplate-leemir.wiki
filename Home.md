@@ -8,7 +8,7 @@ Welcome to the webpack-boilerplate-leemir wiki!
 
 **Webpack**
 - [babel loader](https://github.com/LeeMir/webpack-boilerplate-leemir/wiki/babel-loader)
-- mode split(dev vs prod)
+- [mode split(dev vs prod)](https://github.com/LeeMir/webpack-boilerplate-leemir/wiki/mode-split(dev-vs-prod))
 - css(scss) 번들링
 - assets 번들링
 - tree shaking
