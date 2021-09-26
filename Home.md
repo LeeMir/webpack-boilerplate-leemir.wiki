@@ -7,7 +7,7 @@ Welcome to the webpack-boilerplate-leemir wiki!
 - [@babel/preset-env](https://github.com/LeeMir/webpack-boilerplate-leemir/wiki/@babel-plugin-proposal-class-properties)
 
 **Webpack**
-- babel loader
+- [babel loader](https://github.com/LeeMir/webpack-boilerplate-leemir/wiki/babel-loader)
 - mode split(dev vs prod)
 - css(scss) 번들링
 - assets 번들링
